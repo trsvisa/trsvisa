@@ -391,6 +391,12 @@ document.querySelectorAll('.nav-links a').forEach(function(a){a.addEventListener
     b.classList.toggle('cc-open');
   };
   window.ccOpen=function(){var b=document.getElementById('cc-banner');b.classList.add('cc-show');ccToggleSettings();};
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[href]'); if(!a||!window.gtag)return;
+    var h=a.getAttribute('href');
+    if(h.indexOf('tel:')===0)gtag('event','phone_click',{link_url:h});
+    else if(h.indexOf('mailto:')===0)gtag('event','email_click',{link_url:h});
+  });
   var c=get();
   if(c==='granted'){loadGA();}
   else if(c!=='denied'){document.getElementById('cc-banner').classList.add('cc-show');}
