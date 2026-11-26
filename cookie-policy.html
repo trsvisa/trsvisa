@@ -384,6 +384,7 @@ document.querySelectorAll('.nav-links a').forEach(function(a){a.addEventListener
     var h=a.getAttribute('href');
     if(h.indexOf('tel:')===0)gtag('event','phone_click',{link_url:h});
     else if(h.indexOf('mailto:')===0)gtag('event','email_click',{link_url:h});
+    else if(h.indexOf('contact.html')===0&&a.classList.contains('btn'))gtag('event','book_consultation_click',{page_path:location.pathname});
   });
   var c=get();
   if(c==='granted'){loadGA();}
