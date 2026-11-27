@@ -356,4 +356,19 @@ document.querySelectorAll('.nav-links a').forEach(function(a){a.addEventListener
 </script>
 <!-- /Cookie consent banner -->
 
+<script>
+/* Pricing engagement tracking */
+(function(){
+  var opened={}, engaged=false;
+  document.querySelectorAll('details').forEach(function(d){
+    d.addEventListener('toggle',function(){
+      if(!d.open||!window.gtag)return;
+      var el=d.querySelector('summary .lang-en');
+      var name=el?el.textContent.trim():'unknown';
+      if(!opened[name]){opened[name]=true;gtag('event','price_category_open',{price_category:name});}
+      if(!engaged){engaged=true;gtag('event','pricing_engaged',{price_category:name});}
+    });
+  });
+})();
+</script>
 </body></html>
