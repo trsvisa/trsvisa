@@ -146,6 +146,8 @@ def build(page, lang):
         s = re.sub(r'<meta property="og:description" content="[^"]*">',
                    f'<meta property="og:description" content="{html.escape(desc)}">', s, count=1)
         s = s.replace('<meta property="og:locale" content="en_GB">', '<meta property="og:locale" content="ru_RU">')
+        s = s.replace('<meta property="og:image" content="https://trsvisa.co.uk/images/og-image-en.jpg">',
+                      '<meta property="og:image" content="https://trsvisa.co.uk/images/og-image-ru.jpg">')
         s = re.sub(r'<meta property="og:url" content="[^"]*">',
                    f'<meta property="og:url" content="{url_for(page, "ru")}">', s, count=1)
         new_canon = f'<link rel="canonical" href="{url_for(page, "ru")}">'
