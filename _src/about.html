@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About Us — TRSvisa</title>
+<meta name="description" content="About TRSvisa: IAA-regulated Level 3 immigration advisers handling complex immigration and nationality cases, including First-tier and Upper Tribunal appeals.">
+<link rel="canonical" href="https://trsvisa.co.uk/about.html">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TRSvisa">
+<meta property="og:title" content="About Us — TRSvisa">
+<meta property="og:description" content="About TRSvisa: IAA-regulated Level 3 immigration advisers handling complex immigration and nationality cases, including First-tier and Upper Tribunal appeals.">
+<meta property="og:url" content="https://trsvisa.co.uk/about.html">
+<meta property="og:image" content="https://trsvisa.co.uk/images/og-image-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--navy:#0D2137;--gold:#C9A84C;--white:#FFFFFF;--font-body:'Georgia',serif;--font-sans:'Helvetica Neue',Arial,sans-serif;}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:var(--font-body);color:var(--navy);background:var(--white);}
+a{color:inherit;text-decoration:none;}
+
+/* NAV */
+.nav{background:var(--navy);position:sticky;top:0;z-index:100;}
+.nav-inner{max-width:1140px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;height:150px;}
+.nav-logo img{height:70px;width:auto;display:block;}
+.nav-links{display:flex;gap:32px;list-style:none;align-items:center;margin-left:48px;}
+.nav-links a{color:var(--white);font-family:var(--font-sans);font-size:14px;letter-spacing:.04em;opacity:.85;transition:opacity .2s;}
+.nav-links a:hover,.nav-links a.active{opacity:1;border-bottom:2px solid var(--gold);padding-bottom:2px;}
+.nav-right{display:flex;align-items:center;gap:24px;}
+.lang-switcher{display:flex;gap:4px;}
+.lang-btn{background:none;border:1px solid rgba(255,255,255,.3);color:var(--white);font-family:var(--font-sans);font-size:12px;padding:4px 8px;cursor:pointer;border-radius:3px;transition:all .2s;}
+.lang-btn.active{background:var(--white);color:var(--navy);}
+.nav-phone{color:var(--white);font-family:var(--font-sans);font-size:14px;font-weight:600;}
+
+/* HERO BANNER */
+.hero-banner{width:100%;overflow:hidden;position:relative;}.hero-caption{position:absolute;left:0;right:0;bottom:0;background:rgba(13,33,55,.72);padding:18px 24px;text-align:center;}.hero-caption span{color:var(--white);font-family:var(--font-sans);font-size:14px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;}@media(max-width:640px){.hero-caption{padding:12px 16px;}.hero-caption span{font-size:11px;letter-spacing:.12em;}}
+.hero-banner img{width:100%;display:block;height:auto;}
+
+/* PAGE HEADER (for inner pages) */
+.page-header{background:var(--navy);padding:64px 24px 56px;text-align:center;}
+.page-header h1{color:var(--white);font-size:clamp(28px,5vw,48px);font-weight:normal;margin-bottom:12px;}
+.page-header p{color:rgba(255,255,255,.7);font-family:var(--font-sans);font-size:16px;}
+
+/* SECTION */
+section{padding:72px 24px;}
+.wrap{max-width:1140px;margin:0 auto;}
+.section-title{font-size:clamp(22px,4vw,34px);font-weight:normal;color:var(--navy);margin-bottom:8px;}
+.section-sub{font-family:var(--font-sans);color:var(--navy);font-size:15px;margin-bottom:40px;opacity:.7;}
+.tint{background:#f5f7fa;}
+
+/* BUTTONS */
+.btn{display:inline-block;padding:14px 32px;font-family:var(--font-sans);font-size:14px;font-weight:600;letter-spacing:.05em;border-radius:4px;cursor:pointer;transition:all .2s;}
+.btn-navy{background:var(--navy);color:var(--white);}
+.btn-navy:hover{background:#1a3a5c;}
+.btn-outline{background:transparent;color:var(--white);border:2px solid var(--white);}
+.btn-outline:hover{background:var(--white);color:var(--navy);}
+.btn-gold{background:var(--gold);color:var(--white);border:none;}
+.btn-gold:hover{background:#b8943e;}
+
+/* HERO SECTION (home) */
+.hero-section{background:var(--navy);padding:72px 24px 80px;}
+.hero-inner{max-width:1140px;margin:0 auto;display:grid;grid-template-columns:1fr;gap:40px;}
+.hero-section h1{color:var(--white);font-size:clamp(28px,5vw,52px);font-weight:normal;line-height:1.15;margin-bottom:20px;}
+.hero-section .lead{color:rgba(255,255,255,.85);font-size:16px;line-height:1.75;margin-bottom:12px;}
+.hero-btns{display:flex;gap:16px;flex-wrap:wrap;margin-top:32px;}
+.hero-steps{display:flex;gap:0;border-top:1px solid rgba(255,255,255,.15);margin-top:48px;padding-top:28px;}
+.hero-step{flex:1;padding-right:24px;}
+.hero-step:not(:last-child){border-right:1px solid rgba(255,255,255,.15);margin-right:24px;}
+.hero-step .lbl{color:var(--white);font-weight:600;font-size:15px;}
+
+/* ABOUT PAGE */
+.about-grid{display:block;}
+.about-text p{line-height:1.8;margin-bottom:16px;color:var(--navy);font-size:16px;}
+
+/* TEAM */
+.team-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:36px;margin-top:48px;}
+.team-card{text-align:center;}
+.team-card img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top;border-radius:4px;margin-bottom:16px;}
+.team-card .name{font-size:17px;font-weight:600;color:var(--navy);margin-bottom:4px;}
+.team-card .role{font-family:var(--font-sans);font-size:13px;color:var(--navy);opacity:.6;}
+
+/* SERVICES */
+.services-tabs{display:flex;gap:0;margin-bottom:36px;border-bottom:2px solid #e0e5ed;}
+.tab-btn{background:none;border:none;padding:12px 28px;font-family:var(--font-sans);font-size:14px;font-weight:600;color:var(--navy);cursor:pointer;opacity:.5;border-bottom:3px solid transparent;margin-bottom:-2px;transition:all .2s;}
+.tab-btn.active{opacity:1;border-bottom-color:var(--navy);}
+.tab-panel{display:none;}.tab-panel.active{display:block;}
+.accordion details{border-bottom:1px solid #e0e5ed;}
+.accordion summary{padding:18px 0;font-family:var(--font-sans);font-size:15px;font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;color:var(--navy);}
+.accordion summary::after{content:'+';font-size:20px;color:var(--navy);}
+.accordion details[open] summary::after{content:'−';}
+.accordion .acc-body{padding:0 0 20px;font-size:15px;line-height:1.75;color:var(--navy);}
+.accordion .acc-body p{margin-bottom:12px;}
+
+/* PRICES */
+.fee-highlight{background:var(--navy);border-radius:6px;padding:40px;display:grid;grid-template-columns:1.3fr 1fr;gap:36px;margin-bottom:56px;align-items:start;}
+.fee-highlight h3{color:var(--white);font-size:22px;margin-bottom:12px;font-weight:normal;}
+.fee-highlight p{color:rgba(255,255,255,.78);font-size:15px;line-height:1.7;}
+.consult-prices{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:16px;}
+.consult-price{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:4px;padding:16px 20px;flex:1;min-width:140px;}
+.consult-price .amount{font-size:28px;font-weight:700;color:var(--white);display:block;}
+.consult-price .label{font-family:var(--font-sans);font-size:12px;color:rgba(255,255,255,.65);margin-top:4px;display:block;}
+.consult-note{font-family:var(--font-sans);font-size:13px;color:rgba(255,255,255,.6);line-height:1.6;}
+.fee-table{width:100%;border-collapse:collapse;font-family:var(--font-sans);font-size:14px;}
+.fee-table th{text-align:left;padding:10px 12px;background:#f0f3f7;color:var(--navy);font-weight:600;}
+.fee-table td{padding:10px 12px;border-bottom:1px solid #e8ecf2;color:var(--navy);}
+.fee-table td:last-child{text-align:right;font-weight:600;white-space:nowrap;}
+.fee-note{font-family:var(--font-sans);font-size:12.5px;color:var(--navy);opacity:.6;margin-top:32px;line-height:1.6;}
+.terms-box{background:#f5f7fa;border-left:3px solid var(--navy);padding:24px 28px;border-radius:0 4px 4px 0;margin-top:48px;}
+.terms-box h3{font-size:17px;margin-bottom:12px;color:var(--navy);}
+.terms-box p{font-family:var(--font-sans);font-size:14px;line-height:1.7;color:var(--navy);margin-bottom:10px;}
+
+/* TESTIMONIALS */
+.testimonials-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px;margin-top:40px;}
+.testimonial-card{background:var(--white);border:1px solid #e0e5ed;border-radius:6px;padding:28px;}
+.testimonial-card .quote{font-size:14px;line-height:1.75;color:var(--navy);margin-bottom:16px;}
+.testimonial-card .author{font-family:var(--font-sans);font-size:13px;font-weight:600;color:var(--navy);}
+.testimonial-card .stars{color:var(--gold);font-size:14px;margin-bottom:10px;letter-spacing:2px;}
+
+/* CONTACT */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;}
+.contact-info .item{display:flex;gap:16px;margin-bottom:28px;align-items:flex-start;}
+.contact-info .item-icon{width:36px;height:36px;background:var(--navy);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--white);font-size:16px;}
+.contact-info .item-text .lbl{font-family:var(--font-sans);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--navy);opacity:.5;margin-bottom:3px;}
+.contact-info .item-text .val{font-family:var(--font-sans);font-size:15px;font-weight:600;color:var(--navy);}
+.contact-form label{display:block;font-family:var(--font-sans);font-size:13px;font-weight:600;color:var(--navy);margin-bottom:6px;margin-top:18px;}
+.contact-form input,.contact-form textarea,.contact-form select{width:100%;padding:10px 14px;border:1px solid #d0d7e2;border-radius:4px;font-family:var(--font-sans);font-size:14px;color:var(--navy);background:var(--white);}
+.contact-form textarea{min-height:100px;resize:vertical;}
+.contact-form input:focus,.contact-form textarea:focus{outline:2px solid var(--navy);}
+.contact-form .submit-btn{margin-top:24px;width:100%;padding:14px;background:var(--navy);color:var(--white);border:none;font-family:var(--font-sans);font-size:15px;font-weight:600;cursor:pointer;border-radius:4px;}
+.contact-form .submit-btn:hover{background:#1a3a5c;}
+
+/* FOOTER */
+footer{background:var(--navy);padding:48px 24px 24px;}
+.footer-grid{max-width:1140px;margin:0 auto;display:grid;grid-template-columns:1fr;gap:48px;margin-bottom:36px;}
+.footer-logo img{height:42px;margin-bottom:16px;}
+.footer-partner-row{display:flex;align-items:flex-start;gap:16px;margin-top:20px;}
+.footer-partner-row img{height:76px;background:var(--white);padding:10px 16px;border-radius:6px;display:block;flex-shrink:0;}
+.footer-desc{font-family:var(--font-sans);color:rgba(255,255,255,.6);font-size:13px;line-height:1.7;margin-bottom:20px;}
+.footer-bottom{max-width:1140px;margin:0 auto;border-top:1px solid rgba(255,255,255,.1);padding-top:20px;font-family:var(--font-sans);font-size:12px;color:rgba(255,255,255,.4);}
+
+/* LANG */
+.lang-ru{display:none;}
+.lang-en{display:inline;}
+body.ru .lang-en{display:none;}
+body.ru .lang-ru{display:inline;}
+p.lang-ru,div.lang-ru,span.lang-ru.block{display:none;}
+body.ru p.lang-en,body.ru div.lang-en,body.ru span.lang-en.block{display:none;}
+body.ru p.lang-ru,body.ru div.lang-ru,body.ru span.lang-ru.block{display:block;}
+
+.nav-toggle{display:none;background:none;border:none;cursor:pointer;padding:8px;flex-direction:column;gap:5px;z-index:101;flex-shrink:0;}
+.nav-toggle span{display:block;width:24px;height:2px;background:var(--white);border-radius:2px;transition:transform .2s,opacity .2s;}
+.nav.menu-open .nav-toggle span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.nav.menu-open .nav-toggle span:nth-child(2){opacity:0;}
+.nav.menu-open .nav-toggle span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+.mobile-nav-panel{display:contents;}
+.mobile-lang-switcher{display:none;}
+@media(max-width:768px){
+  .nav-links{display:none;}
+  .nav-toggle{display:flex;padding:14px 12px;margin-right:-12px;}
+  .nav-phone{display:none;}
+  .nav-right .lang-switcher{display:none;}
+  .nav-right{gap:0;}
+  .nav-logo img{height:44px;}
+  .nav.menu-open .mobile-nav-panel{
+    display:flex;
+    flex-direction:column;
+    position:absolute;
+    top:100%;
+    left:0;
+    right:0;
+    background:var(--navy);
+    padding:8px 24px 20px;
+    box-shadow:0 12px 24px rgba(0,0,0,.25);
+  }
+  .nav.menu-open .mobile-lang-switcher{display:flex;gap:10px;padding:10px 0 14px;border-bottom:1px solid rgba(255,255,255,.1);margin-bottom:4px;order:-1;}
+  .mobile-lang-switcher .lang-btn{padding:6px 14px;font-size:13px;}
+  .nav.menu-open .nav-links{
+    display:flex;
+    flex-direction:column;
+    position:static;
+    margin:0;
+    padding:0;
+    gap:0;
+    background:none;
+    box-shadow:none;
+  }
+  .nav.menu-open .nav-links li{width:100%;list-style:none;}
+  .nav.menu-open .nav-links a{display:block;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.1);color:rgba(255,255,255,.85);}
+  .nav.menu-open .nav-links a.active{color:var(--gold);}
+  .about-grid,.contact-grid,.fee-highlight{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-steps{flex-direction:column;gap:16px;}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="/" class="nav-logo"><img src="images/logo.png" alt="TRSvisa"></a>
+    <div class="mobile-nav-panel"><div class="mobile-lang-switcher"><button class="lang-btn active" onclick="setLang('en')">EN</button><button class="lang-btn" onclick="setLang('ru')">RU</button></div><ul class="nav-links"><li><a href="/"><span class="lang-en">Home</span><span class="lang-ru">Главная</span></a></li>
+<li><a href="about.html" class="active"><span class="lang-en">About</span><span class="lang-ru">О нас</span></a></li>
+<li><a href="services.html"><span class="lang-en">Services</span><span class="lang-ru">Услуги</span></a></li>
+<li><a href="prices.html"><span class="lang-en">Prices</span><span class="lang-ru">Цены</span></a></li>
+<li><a href="testimonials.html"><span class="lang-en">Testimonials</span><span class="lang-ru">Отзывы</span></a></li>
+<li><a href="contact.html"><span class="lang-en">Contact</span><span class="lang-ru">Контакт</span></a></li>
+</ul></div>
+    <div class="nav-right">
+      <div class="lang-switcher">
+        <button class="lang-btn active" onclick="setLang('en')">EN</button>
+        <button class="lang-btn" onclick="setLang('ru')">RU</button>
+      </div>
+      <a href="tel:+447450254380" class="nav-phone">+44 7450 254380</a>
+      <button class="nav-toggle" onclick="toggleMobileMenu()" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<div class="hero-banner"><img src="images/hero-about.jpg" alt="London"><div class="hero-caption"><span class="lang-en">IMMIGRATION &amp; ADVISORY SERVICES</span><span class="lang-ru">ИММИГРАЦИОННЫЕ И КОНСУЛЬТАЦИОННЫЕ УСЛУГИ</span></div></div>
+<section>
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-text">
+        <h2 class="section-title"><span class="lang-en">About TRSvisa</span><span class="lang-ru">О компании TRSvisa</span></h2>
+        <p class="lang-en">TRSvisa is regulated by the Immigration Advice Authority (IAA) and authorised at Level 3. This authorisation enables us to undertake complex immigration and nationality casework and represent clients before the First-tier Tribunal and Upper Tribunal (Immigration and Asylum Chamber).</p>
+        <p class="lang-en">We provide clear, strategic advice tailored to each client's circumstances, preparing thorough legal representations and supporting applications from initial assessment through to decision. Our focus is on delivering high-quality immigration and nationality services with professionalism, accuracy, and attention to detail.</p>
+        <p class="lang-ru">TRSvisa регулируется Органом иммиграционных консультаций (IAA) и авторизована на уровне 3. Эта авторизация позволяет нам вести сложные дела в области иммиграции и гражданства, а также представлять интересы клиентов в Трибунале первой инстанции и Верховном трибунале (Иммиграционная и апелляционная палата).</p>
+        <p class="lang-ru">Мы предоставляем чёткие стратегические консультации с учётом обстоятельств каждого клиента, готовим полноценные правовые представления и сопровождаем заявления от первоначальной оценки до принятия решения. Наша цель — предоставлять высококачественные иммиграционные услуги с профессионализмом, точностью и вниманием к деталям.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="tint">
+  <div class="wrap">
+    <h2 class="section-title"><span class="lang-en">Our Team</span><span class="lang-ru">Наша команда</span></h2>
+    <div class="team-grid">
+      <div class="team-card">
+        <img loading="lazy" decoding="async" src="images/team-1.jpg" alt="Alevtina Kempster">
+        <div class="name">Alevtina Kempster</div>
+        <div class="role"><span class="lang-en">Founder & Senior Immigration Consultant</span><span class="lang-ru">Основатель и старший иммиграционный консультант</span></div>
+      </div>
+      <div class="team-card">
+        <img loading="lazy" decoding="async" src="images/team-2.jpg" alt="Amanda Penfold">
+        <div class="name">Amanda Penfold</div>
+        <div class="role"><span class="lang-en">Senior Immigration Consultant</span><span class="lang-ru">Старший иммиграционный консультант</span></div>
+      </div>
+      <div class="team-card">
+        <img loading="lazy" decoding="async" src="images/team-3.jpg" alt="Valeria Kukolkina">
+        <div class="name">Valeria Kukolkina</div>
+        <div class="role"><span class="lang-en">Main Administrator</span><span class="lang-ru">Главный администратор</span></div>
+      </div>
+      <div class="team-card">
+        <img loading="lazy" decoding="async" src="images/team-4.jpg" alt="Marina Murray">
+        <div class="name">Marina Murray</div>
+        <div class="role"><span class="lang-en">Business & Marketing Consultant</span><span class="lang-ru">Бизнес и маркетинг консультант</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-logo"><img src="images/logo.png" alt="TRSvisa"></div>
+      <div class="footer-partner-row"><img loading="lazy" decoding="async" src="images/partner-badge.jpg" alt="Immigration Advice Authority"><div><p class="footer-desc lang-en" style="margin-bottom:0;">Registered in England and Wales under the Companies Act 2006 as a Limited Company (No. 13367359).<br>TRSvisa Ltd is regulated by the Immigration Advice Authority (IAA F202100316).</p><p class="footer-desc lang-ru" style="margin-bottom:0;">Зарегистрирована в Англии и Уэльсе в соответствии с Законом о компаниях 2006 года как компания с ограниченной ответственностью (№ 13367359).<br>TRSvisa Ltd регулируется Органом иммиграционных консультаций (IAA F202100316).</p></div></div>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 TRSvisa Ltd. <span class="lang-en">All rights reserved.</span><span class="lang-ru">Все права защищены.</span> &nbsp;|&nbsp; <span class="lang-en">Company No.</span><span class="lang-ru">Рег. номер</span> 13367359 &nbsp;|&nbsp; info@trsvisa.co.uk &nbsp;|&nbsp; <a href="privacy-policy.html" style="color:inherit;text-decoration:underline;"><span class="lang-en">Privacy Policy</span><span class="lang-ru">Политика конфиденциальности</span></a> &nbsp;|&nbsp; <a href="cookie-policy.html" style="color:inherit;text-decoration:underline;"><span class="lang-en">Cookie Policy</span><span class="lang-ru">Политика cookies</span></a> &nbsp;|&nbsp; <a href="#" onclick="ccOpen();return false;" style="color:inherit;text-decoration:underline;"><span class="lang-en">Cookie settings</span><span class="lang-ru">Настройки cookies</span></a> &nbsp;|&nbsp; <span class="lang-en">Photos courtesy of <a href="https://www.instagram.com/_sergeygavrilov_" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">Sergey Gavrilov</a></span><span class="lang-ru">Фото предоставлены <a href="https://www.instagram.com/_sergeygavrilov_" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">Сергеем Гавриловым</a></span></div>
+</footer>
+<script>
+function setLang(l){
+  document.body.classList.remove('en','ru');
+  document.body.classList.add(l);
+  document.querySelectorAll('.lang-btn').forEach(b=>b.classList.remove('active'));
+  document.querySelectorAll('.lang-btn').forEach(b=>{if(b.textContent.trim().toLowerCase()===l)b.classList.add('active');});
+  localStorage.setItem('trsvisa_lang',l);
+}
+(function(){var l=localStorage.getItem('trsvisa_lang')||'en';setLang(l);})();
+function toggleMobileMenu(){document.querySelector('.nav').classList.toggle('menu-open');}
+document.querySelectorAll('.nav-links a').forEach(function(a){a.addEventListener('click',function(){document.querySelector('.nav').classList.remove('menu-open');});});
+</script>
+<!-- Cookie consent banner -->
+<style>
+#cc-banner{position:fixed;left:0;right:0;bottom:0;z-index:9999;background:var(--navy,#0D2137);color:#fff;border-top:3px solid var(--gold,#C9A84C);box-shadow:0 -6px 24px rgba(0,0,0,.25);font-family:var(--font-sans,'Helvetica Neue',Arial,sans-serif);display:none;}
+#cc-banner.cc-show{display:block;}
+#cc-banner .cc-inner{max-width:1140px;margin:0 auto;padding:14px 24px;display:flex;gap:28px;align-items:center;}
+#cc-banner .cc-text{flex:1;}
+#cc-banner .cc-title{font-family:var(--font-body,Georgia,serif);font-size:18px;margin:0 0 6px;color:var(--gold,#C9A84C);}
+#cc-banner p{margin:0;font-size:14px;line-height:1.55;color:rgba(255,255,255,.85);}
+#cc-banner a{color:var(--gold,#C9A84C);text-decoration:underline;}
+#cc-banner .cc-actions{display:flex;gap:10px;flex-shrink:0;flex-wrap:wrap;}
+#cc-banner button{font-family:inherit;font-size:14px;padding:11px 20px;border-radius:3px;cursor:pointer;border:1px solid var(--gold,#C9A84C);transition:all .2s;}
+#cc-banner .cc-accept{background:var(--gold,#C9A84C);color:var(--navy,#0D2137);font-weight:600;}
+#cc-banner .cc-accept:hover{background:#d8ba63;}
+#cc-banner .cc-reject{background:transparent;color:#fff;border-color:rgba(255,255,255,.6);}
+#cc-banner .cc-reject:hover{border-color:#fff;background:rgba(255,255,255,.08);}
+#cc-banner .cc-settings-btn{background:transparent;color:rgba(255,255,255,.8);border-color:transparent;text-decoration:underline;padding:11px 8px;}
+#cc-banner .cc-panel{display:none;max-width:1140px;margin:0 auto;padding:0 24px 22px;}
+#cc-banner.cc-open .cc-panel{display:block;}
+#cc-banner .cc-row{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:14px 0;border-top:1px solid rgba(255,255,255,.12);}
+#cc-banner .cc-row strong{display:block;font-size:14px;margin-bottom:3px;}
+#cc-banner .cc-row span.cc-desc{font-size:13px;color:rgba(255,255,255,.7);}
+#cc-banner .cc-always{font-size:12px;color:var(--gold,#C9A84C);white-space:nowrap;}
+#cc-banner .cc-switch{position:relative;width:44px;height:24px;flex-shrink:0;}
+#cc-banner .cc-switch input{opacity:0;width:0;height:0;}
+#cc-banner .cc-slider{position:absolute;inset:0;background:rgba(255,255,255,.25);border-radius:24px;cursor:pointer;transition:.2s;}
+#cc-banner .cc-slider:before{content:"";position:absolute;width:18px;height:18px;left:3px;top:3px;background:#fff;border-radius:50%;transition:.2s;}
+#cc-banner .cc-switch input:checked+.cc-slider{background:var(--gold,#C9A84C);}
+#cc-banner .cc-switch input:checked+.cc-slider:before{transform:translateX(20px);}
+#cc-banner .cc-save{margin-top:8px;background:var(--gold,#C9A84C);color:var(--navy,#0D2137);font-weight:600;}
+@media(max-width:768px){
+  #cc-banner .cc-inner{flex-direction:column;align-items:stretch;gap:16px;padding:18px 18px;}
+  #cc-banner .cc-actions{flex-direction:column;}
+  #cc-banner .cc-actions button{width:100%;}
+  #cc-banner .cc-panel{padding:0 18px 18px;}
+}
+</style>
+<div id="cc-banner" role="dialog" aria-live="polite" aria-label="Cookie consent">
+  <div class="cc-inner">
+    <div class="cc-text">
+      <p>
+        <span class="lang-en"><strong style="color:var(--gold,#C9A84C);font-weight:600;">We respect your privacy.</strong> With your consent, we use analytics cookies to make our site better. <a href="cookie-policy.html">Cookie Policy</a></span>
+        <span class="lang-ru"><strong style="color:var(--gold,#C9A84C);font-weight:600;">Мы уважаем вашу конфиденциальность.</strong> С вашего согласия мы используем аналитические cookies, чтобы сделать сайт лучше. <a href="cookie-policy.html">Подробнее</a></span>
+      </p>
+    </div>
+    <div class="cc-actions">
+      <button type="button" class="cc-settings-btn" onclick="ccToggleSettings()"><span class="lang-en">Settings</span><span class="lang-ru">Настройки</span></button>
+      <button type="button" class="cc-reject" onclick="ccSave(false)"><span class="lang-en">Reject</span><span class="lang-ru">Отклонить</span></button>
+      <button type="button" class="cc-accept" onclick="ccSave(true)"><span class="lang-en">Accept all</span><span class="lang-ru">Принять все</span></button>
+    </div>
+  </div>
+  <div class="cc-panel">
+    <div class="cc-row">
+      <div><strong><span class="lang-en">Essential cookies</span><span class="lang-ru">Необходимые cookies</span></strong>
+      <span class="cc-desc"><span class="lang-en">Remember your language and cookie choice. The site cannot work properly without them.</span><span class="lang-ru">Запоминают язык и ваш выбор по cookies. Без них сайт не работает корректно.</span></span></div>
+      <span class="cc-always"><span class="lang-en">Always on</span><span class="lang-ru">Всегда включены</span></span>
+    </div>
+    <div class="cc-row">
+      <div><strong><span class="lang-en">Analytics cookies (Google Analytics)</span><span class="lang-ru">Аналитические cookies (Google Analytics)</span></strong>
+      <span class="cc-desc"><span class="lang-en">Help us understand which pages are visited and how the site is used.</span><span class="lang-ru">Помогают понять, какие страницы посещают и как используют сайт.</span></span></div>
+      <label class="cc-switch"><input type="checkbox" id="cc-analytics"><span class="cc-slider"></span></label>
+    </div>
+    <button type="button" class="cc-save" onclick="ccSave(document.getElementById('cc-analytics').checked)"><span class="lang-en">Save my choice</span><span class="lang-ru">Сохранить выбор</span></button>
+  </div>
+</div>
+<script>
+(function(){
+  var KEY='trsvisa_consent', GA='G-LEXHZV0FXJ', loaded=false;
+  function loadGA(){
+    if(loaded)return; loaded=true;
+    var s=document.createElement('script'); s.async=true;
+    s.src='https://www.googletagmanager.com/gtag/js?id='+GA; document.head.appendChild(s);
+    window.dataLayer=window.dataLayer||[];
+    window.gtag=function(){dataLayer.push(arguments);};
+    gtag('js',new Date()); gtag('config',GA,{anonymize_ip:true});
+  }
+  function get(){try{return localStorage.getItem(KEY);}catch(e){return null;}}
+  window.ccSave=function(ok){
+    try{localStorage.setItem(KEY,ok?'granted':'denied');}catch(e){}
+    var b=document.getElementById('cc-banner'); b.classList.remove('cc-show','cc-open');
+    if(ok){loadGA();}else if(loaded){location.reload();}
+  };
+  window.ccToggleSettings=function(){
+    var b=document.getElementById('cc-banner');
+    document.getElementById('cc-analytics').checked=(get()==='granted');
+    b.classList.toggle('cc-open');
+  };
+  window.ccOpen=function(){var b=document.getElementById('cc-banner');b.classList.add('cc-show');ccToggleSettings();};
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[href]'); if(!a||!window.gtag)return;
+    var h=a.getAttribute('href');
+    if(h.indexOf('tel:')===0)gtag('event','phone_click',{link_url:h});
+    else if(h.indexOf('mailto:')===0)gtag('event','email_click',{link_url:h});
+    else if(h.indexOf('contact.html')===0&&a.classList.contains('btn'))gtag('event','book_consultation_click',{page_path:location.pathname});
+  });
+  var c=get();
+  if(c==='granted'){loadGA();}
+  else if(c!=='denied'){document.getElementById('cc-banner').classList.add('cc-show');}
+})();
+</script>
+<!-- /Cookie consent banner -->
+
+</body>
+</html>
