@@ -1,11 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://trsvisa.co.uk/</loc><lastmod>2026-11-30</lastmod><priority>1.0</priority></url>
-  <url><loc>https://trsvisa.co.uk/about.html</loc><lastmod>2026-11-30</lastmod><priority>0.8</priority></url>
-  <url><loc>https://trsvisa.co.uk/services.html</loc><lastmod>2026-11-30</lastmod><priority>0.9</priority></url>
-  <url><loc>https://trsvisa.co.uk/prices.html</loc><lastmod>2026-11-30</lastmod><priority>0.9</priority></url>
-  <url><loc>https://trsvisa.co.uk/testimonials.html</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
-  <url><loc>https://trsvisa.co.uk/contact.html</loc><lastmod>2026-11-30</lastmod><priority>0.8</priority></url>
-  <url><loc>https://trsvisa.co.uk/privacy-policy.html</loc><lastmod>2026-11-30</lastmod><priority>0.2</priority></url>
-  <url><loc>https://trsvisa.co.uk/cookie-policy.html</loc><lastmod>2026-11-30</lastmod><priority>0.2</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://trsvisa.co.uk/</loc><xhtml:link rel="alternate" hreflang="en" href="https://trsvisa.co.uk/"/><xhtml:link rel="alternate" hreflang="ru" href="https://trsvisa.co.uk/ru/"/><lastmod>2026-11-30</lastmod><priority>1.0</priority></url>
+  <url><loc>https://trsvisa.co.uk/ru/</loc><xhtml:link rel="alternate" hreflang="en" href="https://trsvisa.co.uk/"/><xhtml:link rel="alternate" hreflang="ru" href="https://trsvisa.co.uk/ru/"/><lastmod>2026-11-30</lastmod><priority>1.0</priority></url>
+  <url><loc>https://trsvisa.co.uk/about.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://trsvisa.co.uk/about.html"/><xhtml:link rel="alternate" hreflang="ru" href="https://trsvisa.co.uk/ru/about.html"/><lastmod>2026-11-30</lastmod><priority>0.8</priority></url>
+  <url><loc>https://trsvisa.co.uk/ru/about.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://trsvisa.co.uk/about.html"/><xhtml:link rel="alternate" hreflang="ru" href="https://trsvisa.co.uk/ru/about.html"/><lastmod>2026-11-30</lastmod><priority>0.8</priority></url>
+  <url><loc>https://trsvisa.co.uk/services.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://trsvisa.co.uk/services.html"/><xhtml:link rel="alternate" hreflang="ru" href="https://trsvisa.co.uk/ru/services.html"/><lastmod>2026-11-30</lastmod><priority>0.9</priority></url>
+  <url><loc>https://trsvisa.co.uk/ru/services.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://trsvisa.co.uk/services.html"/><xhtml:link rel="alternate" hreflang="ru" href="https://trsvisa.co.uk/ru/services.html"/><lastmod>2026-11-30</lastmod><priority>0.9</priority></url>
+  <url><loc>https://trsvisa.co.uk/prices.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://trsvisa.co.uk/prices.html"/><xhtml:link rel="alternate" hreflang="ru" href="https://trsvisa.co.uk/ru/prices.html"/><lastmod>2026-11-30</lastmod><priority>0.9</priority></url>
+  <url><loc>https://trsvisa.co.uk/ru/prices.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://trsvisa.co.uk/prices.html"/><xhtml:link rel="alternate" hreflang="ru" href="https://trsvisa.co.uk/ru/prices.html"/><lastmod>2026-11-30</lastmod><priority>0.9</priority></url>
+  <url><loc>https://trsvisa.co.uk/testimonials.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://trsvisa.co.uk/testimonials.html"/><xhtml:link rel="alternate" hreflang="ru" href="https://trsvisa.co.uk/ru/testimonials.html"/><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
+  <url><loc>https://trsvisa.co.uk/ru/testimonials.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://trsvisa.co.uk/testimonials.html"/><xhtml:link rel="alternate" hreflang="ru" href="https://trsvisa.co.uk/ru/testimonials.html"/><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
+  <url><loc>https://trsvisa.co.uk/contact.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://trsvisa.co.uk/contact.html"/><xhtml:link rel="alternate" hreflang="ru" href="https://trsvisa.co.uk/ru/contact.html"/><lastmod>2026-11-30</lastmod><priority>0.8</priority></url>
+  <url><loc>https://trsvisa.co.uk/ru/contact.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://trsvisa.co.uk/contact.html"/><xhtml:link rel="alternate" hreflang="ru" href="https://trsvisa.co.uk/ru/contact.html"/><lastmod>2026-11-30</lastmod><priority>0.8</priority></url>
+  <url><loc>https://trsvisa.co.uk/privacy-policy.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://trsvisa.co.uk/privacy-policy.html"/><xhtml:link rel="alternate" hreflang="ru" href="https://trsvisa.co.uk/ru/privacy-policy.html"/><lastmod>2026-11-30</lastmod><priority>0.3</priority></url>
+  <url><loc>https://trsvisa.co.uk/ru/privacy-policy.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://trsvisa.co.uk/privacy-policy.html"/><xhtml:link rel="alternate" hreflang="ru" href="https://trsvisa.co.uk/ru/privacy-policy.html"/><lastmod>2026-11-30</lastmod><priority>0.3</priority></url>
+  <url><loc>https://trsvisa.co.uk/cookie-policy.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://trsvisa.co.uk/cookie-policy.html"/><xhtml:link rel="alternate" hreflang="ru" href="https://trsvisa.co.uk/ru/cookie-policy.html"/><lastmod>2026-11-30</lastmod><priority>0.3</priority></url>
+  <url><loc>https://trsvisa.co.uk/ru/cookie-policy.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://trsvisa.co.uk/cookie-policy.html"/><xhtml:link rel="alternate" hreflang="ru" href="https://trsvisa.co.uk/ru/cookie-policy.html"/><lastmod>2026-11-30</lastmod><priority>0.3</priority></url>
 </urlset>
