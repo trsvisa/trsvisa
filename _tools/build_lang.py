@@ -55,6 +55,16 @@ RU_META = {
 }
 
 
+# Russian-only landing pages: content in _src/ru-only/<slug>.html, placed into the
+# Services page shell (header, footer, cookie banner, scripts). Published at /ru/<slug>.html.
+RU_ONLY = {
+    "viza-supruga": ("Виза супруга в Великобританию — помощь на русском | TRSvisa",
+                     "Виза супруга, партнёра, жениха или невесты в Великобританию: консультация на русском, "
+                     "подготовка заявления, помощь после отказа. Лицензия IAA уровня 3."),
+}
+RU_ONLY_PRIORITY = "0.8"
+
+
 def url_for(page, lang):
     if lang == "en":
         return SITE + "/" if page == "index" else f"{SITE}/{page}.html"
@@ -102,7 +112,14 @@ INIT_OLD = "(function(){var l=localStorage.getItem('trsvisa_lang')||'en';setLang
 
 def build(page, lang):
     other = "ru" if lang == "en" else "en"
-    s = open(os.path.join(SRC, page + ".html"), encoding="utf-8").read()
+    ru_only = page in RU_ONLY
+    if ru_only:
+        shell = open(os.path.join(SRC, "services.html"), encoding="utf-8").read()
+        body = open(os.path.join(SRC, "ru-only", page + ".html"), encoding="utf-8").read()
+        a, b = shell.index('<div class="hero-banner">'), shell.index("<footer>")
+        s = shell[:a] + body + "\n" + shell[b:]
+    else:
+        s = open(os.path.join(SRC, page + ".html"), encoding="utf-8").read()
 
     # Keep English price-category names for analytics on both versions.
     s = re.sub(r'<summary>(<span class="lang-en">([^<]*)</span>)',
@@ -118,7 +135,8 @@ def build(page, lang):
     new_setlang = ("function setLang(l){try{localStorage.setItem('trsvisa_lang',l);}catch(e){}"
                    f"if(l==='{lang}')return;"
                    "var a=document.querySelector('link[rel=\"alternate\"][hreflang=\"'+l+'\"]');"
-                   "if(a)location.href=a.getAttribute('href');}")
+                   "if(a)location.href=a.getAttribute('href');"
+                   + ("else location.href='/services.html';}" if ru_only else "}"))
     s, n = SETLANG_RE.subn(lambda m: new_setlang, s)
     assert n == 1, (page, "setLang", n)
     init = ("(function(){document.querySelectorAll('.lang-btn').forEach(function(b){"
@@ -132,12 +150,15 @@ def build(page, lang):
     alts = (f'<link rel="alternate" hreflang="en" href="{url_for(page, "en")}">\n'
             f'<link rel="alternate" hreflang="ru" href="{url_for(page, "ru")}">\n'
             f'<link rel="alternate" hreflang="x-default" href="{url_for(page, "en")}">')
+    if ru_only:
+        alts = f'<link rel="alternate" hreflang="ru" href="{url_for(page, "ru")}">'
+
     head_extra = alts
     if lang == "en":
         head_extra += ("\n<script>try{if(localStorage.getItem('trsvisa_lang')==='ru')"
                        f"location.replace('{path_for(page, 'ru')}');}}catch(e){{}}</script>")
     if lang == "ru":
-        title, desc = RU_META[page]
+        title, desc = RU_ONLY[page] if ru_only else RU_META[page]
         s = re.sub(r"<title>[^<]*</title>", f"<title>{html.escape(title, quote=False)}</title>", s, count=1)
         s = re.sub(r'<meta name="description" content="[^"]*">',
                    f'<meta name="description" content="{html.escape(desc)}">', s, count=1)
@@ -157,7 +178,8 @@ def build(page, lang):
         s = s.replace('src="images/', 'src="/images/').replace('href="/"', 'href="/ru/"')
     s = s.replace(canon, canon + "\n" + head_extra, 1)
 
-    s = s.replace("<!DOCTYPE html>", "<!DOCTYPE html>\n<!-- Generated from _src/" + page +
+    src_name = ("ru-only/" + page) if ru_only else page
+    s = s.replace("<!DOCTYPE html>", "<!DOCTYPE html>\n<!-- Generated from _src/" + src_name +
                   ".html by _tools/build_lang.py: edit the _src file and re-run the script -->", 1)
     return s
 
@@ -169,6 +191,9 @@ def main():
             dest = os.path.join(ROOT, page + ".html") if lang == "en" else os.path.join(ROOT, "ru", page + ".html")
             with open(dest, "w", encoding="utf-8") as f:
                 f.write(build(page, lang))
+    for page in RU_ONLY:
+        with open(os.path.join(ROOT, "ru", page + ".html"), "w", encoding="utf-8") as f:
+            f.write(build(page, "ru"))
     if LASTMOD:
         rows = []
         for page in PAGES:
@@ -177,11 +202,14 @@ def main():
                                 for l in ("en", "ru"))
                 rows.append(f'  <url><loc>{url_for(page, lang)}</loc>{links}<lastmod>{LASTMOD}</lastmod>'
                             f'<priority>{PRIORITY[page]}</priority></url>')
+        for page in RU_ONLY:
+            rows.append(f'  <url><loc>{url_for(page, "ru")}</loc><lastmod>{LASTMOD}</lastmod>'
+                        f'<priority>{RU_ONLY_PRIORITY}</priority></url>')
         with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
             f.write('<?xml version="1.0" encoding="UTF-8"?>\n'
                     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
                     'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(rows) + "\n</urlset>\n")
-    print("built", len(PAGES) * 2, "pages")
+    print("built", len(PAGES) * 2 + len(RU_ONLY), "pages")
 
 
 if __name__ == "__main__":
